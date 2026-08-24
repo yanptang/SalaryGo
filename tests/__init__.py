@@ -1,2 +1,0 @@
-"""SalaryGo automated acceptance tests."""
-
